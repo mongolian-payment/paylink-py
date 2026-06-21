@@ -1,6 +1,13 @@
 # mongolian-payment-paylink
 
-PayLink card payment SDK for Python — create invoices, query transactions, run reports.
+PayLink card payment SDK for Python (sync + async) — create invoices, query transactions, run reports.
+
+[![PyPI version](https://img.shields.io/pypi/v/mongolian-payment-paylink.svg)](https://pypi.org/project/mongolian-payment-paylink/)
+[![Python versions](https://img.shields.io/pypi/pyversions/mongolian-payment-paylink.svg)](https://pypi.org/project/mongolian-payment-paylink/)
+[![license](https://img.shields.io/pypi/l/mongolian-payment-paylink.svg)](./LICENSE)
+
+> Part of the **[mongolian-payment](https://github.com/mongolian-payment)** SDK suite.
+> Also available for Node.js: **[@mongolian-payment/paylink](https://www.npmjs.com/package/@mongolian-payment/paylink)** ([source](https://github.com/mongolian-payment/paylink-js)).
 
 Wraps the PayLink External API (single `POST /external/process` endpoint, process-code driven).
 
